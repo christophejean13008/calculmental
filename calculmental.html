@@ -35,6 +35,45 @@
     .sync-off    {background:#FFEBEE;color:#B71C1C;border:1.5px solid #FFCDD2}
     .sync-cfg    {background:#F3E5F5;color:#6A1B9A;border:1.5px solid #E1BEE7}
 
+    /* MES BOÎTES NUMÉRIQUES */
+    .btn-perso{font-family:'Fredoka One',cursive;font-size:21px;padding:16px 26px;margin-top:26px;background:linear-gradient(135deg,#7E57C2,#3949AB);color:white;border-radius:50px;box-shadow:var(--shadow);width:100%;max-width:520px}
+    .btn-perso:active{transform:scale(.96)}
+    .p-top{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+    .p-top h1{font-size:28px}
+    .p-hint{font-size:14px;font-weight:700;color:var(--text-light);width:100%}
+    .p-actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .p-big{font-family:'Fredoka One',cursive;font-size:38px;color:white;border-radius:22px;padding:20px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;box-shadow:var(--shadow)}
+    .p-big span{font-size:18px;line-height:1.2}
+    .p-big-a{background:linear-gradient(135deg,#26A69A,#00695C)}.p-big-b{background:linear-gradient(135deg,#FF7043,#D84315)}
+    .p-big:active{transform:scale(.96)}
+    .p-list{width:100%;display:flex;flex-direction:column;gap:12px}
+    .p-set{background:white;border-radius:20px;padding:16px;box-shadow:0 3px 14px rgba(0,0,0,.09);border-left:8px solid var(--c,#999);display:flex;flex-direction:column;gap:8px}
+    .p-set-head{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+    .p-set-title{font-family:'Fredoka One',cursive;font-size:21px;line-height:1.15}
+    .p-set-sub{font-size:12px;font-weight:800;color:var(--text-light);text-transform:uppercase;letter-spacing:.4px}
+    .p-bars{display:flex;height:12px;border-radius:8px;overflow:hidden;background:#EEE}
+    .p-bars div{height:100%}
+    .p-boxes{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;font-weight:800}
+    .p-boxes span{padding:3px 9px;border-radius:50px;color:white}
+    .p-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+    .p-play{font-family:'Fredoka One',cursive;font-size:18px;padding:10px 22px;border-radius:50px;color:white;background:linear-gradient(135deg,#43A047,#1B5E20)}
+    .p-play[disabled]{background:#CFD8DC;color:#78909C}
+    .p-link{font-size:14px;font-weight:800;padding:9px 14px;border-radius:50px;background:#E3F2FD;color:#0D47A1;text-decoration:none}
+    .p-mini{font-size:13px;font-weight:800;padding:8px 12px;border-radius:50px;background:#F5F5F5;color:#546E7A;border:1.5px solid var(--border)}
+    .p-filter{width:100%;display:flex;flex-wrap:wrap;gap:8px}
+    .p-fchip{font-size:15px;font-weight:800;padding:9px 16px;border-radius:50px;background:white;border:2.5px solid var(--border);color:var(--text-light)}
+    .p-fchip.on{background:var(--text);border-color:var(--text);color:white}
+    .p-group{font-family:'Fredoka One',cursive;font-size:20px;margin-top:8px;color:var(--text)}
+    .p-domain{font-size:12px;font-weight:800;color:var(--text-light);text-transform:uppercase;letter-spacing:.5px;margin:6px 0 -4px}
+    .p-skill{background:white;border-radius:16px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+    .p-skill b{font-size:16px}.p-skill small{display:block;font-size:12px;font-weight:700;color:var(--text-light)}
+    .p-add{font-family:'Fredoka One',cursive;font-size:16px;padding:9px 16px;border-radius:50px;background:#7E57C2;color:white;white-space:nowrap}
+    .p-add.done{background:#C8E6C9;color:#1B5E20}
+    .p-card-edit{background:white;border-radius:16px;padding:12px;display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+    .p-card-edit input{font-family:'Nunito',sans-serif;font-size:17px;font-weight:700;padding:12px;border:2.5px solid var(--border);border-radius:12px;width:100%}
+    .p-card-edit button{font-size:20px;background:none}
+    @media(max-width:560px){.p-actions{grid-template-columns:1fr}.p-card-edit{grid-template-columns:1fr auto}.p-card-edit input:nth-child(2){grid-column:1}}
+
     /* SETUP SCREEN */
 
     /* ACCUEIL */
@@ -306,7 +345,6 @@
   <!-- Firebase compat SDK -->
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
-<script>(function(){if(document.referrer&&document.referrer.indexOf('christophejean13008.github.io/all/')>=0)return;fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/boites-de-leitner.json").then(function(r){return r.json();}).then(function(n){return fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/boites-de-leitner.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify((n||0)+1)});}).catch(function(){});})();</script>
 </head>
 <body>
 
@@ -347,6 +385,7 @@
     <button class="btn btn-login" onclick="handleLogin()">Jouer ! 🚀</button>
   </div>
 
+  <button class="btn-perso no-print" onclick="persoOpen()">📦 Créer mes boîtes de Leitner numériques</button>
   <button class="btn-teacher-entry no-print" onclick="openTeacherLock()" style="margin-top:auto;">🔒 Espace enseignant</button>
 </div>
 
@@ -394,7 +433,7 @@
       <button class="btn-correct-ans" onclick="handleAnswer(true)">✓<br><small style="font-size:18px;">Correct</small></button>
     </div>
     <button class="btn-save-quit no-print" id="btn-save-quit" onclick="saveAndQuit()">💾 Sauvegarder et arrêter</button>
-    <button class="btn-quit-game no-print" id="btn-quit-game" onclick="showScreen('dashboard');renderDashboard()">← Retour (sans sauvegarder)</button>
+    <button class="btn-quit-game no-print" id="btn-quit-game" onclick="exitGame()">← Retour (sans sauvegarder)</button>
   </div>
 </div>
 
@@ -409,8 +448,57 @@
   </div>
   <div class="moves-panel" id="moves-panel"></div>
   <div class="fin-btns">
-    <button class="btn btn-back-dash" onclick="showScreen('dashboard');renderDashboard()">📊 Tableau</button>
+    <button class="btn btn-back-dash" onclick="exitGame()">📊 Tableau</button>
   </div>
+</div>
+
+<!-- ========== MES BOÎTES : CHOIX DE L'ÉLÈVE ========== -->
+<div id="screen-perso" class="screen">
+  <div class="p-top"><h1>📦 Mes boîtes de Leitner</h1><button class="btn-ghost" onclick="showScreen('accueil');renderAccueil()">← Accueil</button></div>
+  <div class="acc-section" id="perso-step1" style="width:100%">
+    <div class="acc-section-title">🏫 Ma classe</div>
+    <div class="students-chips" id="perso-classes"></div>
+  </div>
+  <div class="acc-section" id="perso-step2" style="display:none;width:100%;flex-direction:column;gap:14px;">
+    <div class="class-selected-header">
+      <div class="csh-left"><span class="csh-school" id="perso-csh-school">—</span><span class="csh-name" id="perso-csh-name">—</span></div>
+      <button class="btn-change-class" onclick="persoBackClass()">← Changer</button>
+    </div>
+    <div class="acc-section-title" style="font-size:26px;">👤 Qui es-tu ?</div>
+    <div class="students-chips" id="perso-chips"></div>
+    <div style="font-size:13px;font-weight:800;color:var(--text-light);margin-top:10px;">✏️ Nouveau prénom</div>
+    <input type="text" class="input-name" id="perso-prenom" placeholder="Mon prénom…" autocomplete="off" autocorrect="off" autocapitalize="words" maxlength="20">
+    <button class="btn btn-login" onclick="persoLogin()">Entrer 📦</button>
+  </div>
+</div>
+
+<!-- ========== MES BOÎTES : TABLEAU ========== -->
+<div id="screen-persohome" class="screen">
+  <div class="p-top"><h1 id="ph-title">📦 Mes boîtes</h1><button class="btn-ghost" onclick="persoOpen()">← Changer d'élève</button></div>
+  <div class="p-actions">
+    <button class="p-big p-big-a" onclick="persoOpenCatalogue()">🎯<span>Choisir des compétences à apprendre</span></button>
+    <button class="p-big p-big-b" onclick="persoEditSet(null)">✏️<span>Créer mes propres fiches</span></button>
+  </div>
+  <div id="ph-list" class="p-list"></div>
+</div>
+
+<!-- ========== MES BOÎTES : CATALOGUE ========== -->
+<div id="screen-percat" class="screen">
+  <div class="p-top"><h1>🎯 Choisir des compétences</h1><button class="btn-ghost" onclick="persoHome()">← Mes boîtes</button></div>
+  <input type="text" class="input-name" id="pc-search" placeholder="🔎 Chercher (ex : verbes, table de 7…)" oninput="renderCatalogue()" autocomplete="off">
+  <div class="p-filter" id="pc-subjects"></div>
+  <div class="p-filter" id="pc-levels"></div>
+  <div id="pc-list" class="p-list"></div>
+</div>
+
+<!-- ========== MES BOÎTES : CRÉER MES FICHES ========== -->
+<div id="screen-percustom" class="screen">
+  <div class="p-top"><h1>✏️ Mes fiches</h1><button class="btn-ghost" onclick="persoHome()">← Annuler</button></div>
+  <input type="text" class="input-name" id="pe-title" placeholder="Nom de ma boîte (ex : Mes verbes)" maxlength="40">
+  <p class="p-hint">Écris une question au recto et la réponse au verso. L'arbitre verra la réponse.</p>
+  <div id="pe-cards" style="width:100%;display:flex;flex-direction:column;gap:10px;"></div>
+  <button class="btn-ghost" onclick="peAddCard()">＋ Ajouter une fiche</button>
+  <button class="btn btn-login" onclick="peSave()">💾 Enregistrer ma boîte</button>
 </div>
 
 <!-- ========== ÉCRAN 5 : FICHE ========== -->
@@ -1099,16 +1187,17 @@ async function saveAndQuit(){
   // Sauvegarder les mouvements déjà effectués (déjà dans st.boxes via handleAnswer)
   // Marquer comme joué aujourd'hui pour bloquer le reste de la journée
   const today = todayStr();
+  if(session.perso){pst.sets[session.setId].last=today;await pSave();}
+  else{
   _playedTodayCache[session.catId] = today;
   st.lastSessionDates[session.catId] = today;
-  await fbSaveStudent(st);
+  await fbSaveStudent(st);}
   // Afficher un résumé rapide
   const done = session.index;
   const total = session.cards.length;
   const remain = total - done;
   snack(`💾 Sauvegardé ! ${done} carte${done>1?'s':''} faite${done>1?'s':''}, ${remain} restante${remain>1?'s':''} pour demain.`, 3500);
-  showScreen('dashboard');
-  renderDashboard();
+  exitGame();
 }
 
 async function startSession(catId){
@@ -1127,12 +1216,15 @@ async function startSession(catId){
 
 
 function renderCard(){
-  const card=session.cards[session.index],cat=CATS[session.catId],total=session.cards.length,idx=session.index;
+  const card=session.cards[session.index],cat=session.perso?persoCatInfo():CATS[session.catId],total=session.cards.length,idx=session.index;
   const badge=document.getElementById('game-badge');badge.textContent=`${cat.emoji} ${cat.name}`;badge.style.background=cat.color;
   const pill=document.getElementById('game-box-pill');pill.textContent=`📦 Boîte ${card.box}`;pill.style.background=BOX_COLORS[card.box-1];
   document.getElementById('game-progress').textContent=`${idx+1} / ${total}`;
   const fill=document.getElementById('progress-fill');fill.style.width=`${(idx/total)*100}%`;fill.style.background=cat.color;
-  document.getElementById('question-txt').textContent=card.cat==='comp'?card.q:`${card.q} = ?`;
+  const qEl=document.getElementById('question-txt');
+  qEl.textContent=session.perso?card.q:(card.cat==='comp'?card.q:`${card.q} = ?`);
+  qEl.style.fontSize=session.perso?(card.q.length>60?'26px':card.q.length>30?'34px':''):'';
+  const aEl=document.getElementById('answer-txt');aEl.style.fontSize=(session.perso&&card.a.length>30)?'26px':'';
   document.getElementById('answer-txt').textContent=card.a;document.getElementById('answer-txt').style.color=cat.color;
   document.getElementById('card-divider').style.display='none';
   document.getElementById('answer-wrap').classList.remove('show');
@@ -1142,7 +1234,7 @@ function renderCard(){
   // Bouton sauvegarder visible seulement pour les tables de multiplication
   const saveBtn=document.getElementById('btn-save-quit');
   const quitBtn=document.getElementById('btn-quit-game');
-  if(session.catId==='mult'){
+  if(session.catId==='mult'||session.perso){
     saveBtn.style.display='block';
     quitBtn.style.display='none';
   } else {
@@ -1162,9 +1254,10 @@ async function handleAnswer(ok){
   const card=session.cards[session.index],face=document.getElementById('card-face');
   const oldBox=card.box,newBox=ok?Math.min(oldBox+1,5):1;
   if(ok){session.correct++;face.classList.add('flash-ok');}else{session.wrong++;face.classList.add('flash-err');}
-  st.boxes[card.id]=newBox;card.box=newBox;
+  card.box=newBox;
   session.moves.push({q:card.q,oldBox,newBox,ok});
-  await fbSaveStudent(st);
+  if(session.perso){pst.sets[session.setId].boxes[card.id]=newBox;await pSave();}
+  else{st.boxes[card.id]=newBox;await fbSaveStudent(st);}
   setTimeout(()=>{session.index++;if(session.index>=session.cards.length){renderFin();showScreen('fin');}else renderCard();},380);
 }
 
@@ -1180,8 +1273,8 @@ function renderFin(){
   document.getElementById('fin-msg').textContent=msgs[tier];document.getElementById('stat-ok').textContent=correct;document.getElementById('stat-err').textContent=wrong;
   const promoted=moves.filter(m=>m.newBox>m.oldBox),demoted=moves.filter(m=>m.newBox<m.oldBox);
   let html='<h3 class="moves-title">📦 Mouvements des cartes</h3>';
-  if(promoted.length){html+=`<p style="font-weight:800;color:var(--correct);margin-bottom:6px;">⬆️ Avancées (${promoted.length})</p><div class="tags-row">`;promoted.forEach(m=>html+=`<span class="tag tag-ok">${m.q} → boîte ${m.newBox}</span>`);html+='</div>';}
-  if(demoted.length){html+=`<p style="font-weight:800;color:var(--wrong);margin:12px 0 6px;">⬇️ À retravailler (${demoted.length})</p><div class="tags-row">`;demoted.forEach(m=>html+=`<span class="tag tag-err">${m.q}</span>`);html+='</div>';}
+  if(promoted.length){html+=`<p style="font-weight:800;color:var(--correct);margin-bottom:6px;">⬆️ Avancées (${promoted.length})</p><div class="tags-row">`;promoted.forEach(m=>html+=`<span class="tag tag-ok">${esc(m.q)} → boîte ${m.newBox}</span>`);html+='</div>';}
+  if(demoted.length){html+=`<p style="font-weight:800;color:var(--wrong);margin:12px 0 6px;">⬇️ À retravailler (${demoted.length})</p><div class="tags-row">`;demoted.forEach(m=>html+=`<span class="tag tag-err">${esc(m.q)}</span>`);html+='</div>';}
   if(!promoted.length&&!demoted.length)html+='<p style="color:var(--text-light);font-weight:700;">Aucun mouvement.</p>';
   document.getElementById('moves-panel').innerHTML=html;
 }
@@ -1369,6 +1462,359 @@ async function init(){
   showScreen('accueil');
   renderAccueil();
 }
+// ═══════════════════════════════════════════════════════════
+// CATALOGUE DES COMPÉTENCES (matière → niveau → domaine → compétence)
+// ═══════════════════════════════════════════════════════════
+const LINK_GRAM = {url:"https://christophejean13008.github.io/edl/edl.html", label:"📖 S'entraîner : Grammaire 456"};
+const LINK_MULT = {url:"https://christophejean13008.github.io/multigratte/multigratte.html", label:"🎯 S'entraîner : tables à gratter"};
+const SUBJECTS = {
+  "Mathématiques":{emoji:"🔢",color:"#1145A0"},
+  "Français":{emoji:"📚",color:"#C2185B"},
+  "Anglais":{emoji:"🇬🇧",color:"#00695C"},
+  "Géographie":{emoji:"🌍",color:"#2E7D32"},
+  "Histoire":{emoji:"🏛️",color:"#6D4C41"},
+  "Sciences":{emoji:"🔬",color:"#0277BD"}
+};
+const LEVELS = ["CP","CE1","CE2","CM1","CM2"];
+const CAT_SKILLS = [];
+function slug(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"_").replace(/^_|_$/g,"");}
+function S(subject,level,domain,title,pairs,link){
+  const cards = pairs.map(p=>{const i=p.indexOf("|");return {q:p.slice(0,i).trim(),a:p.slice(i+1).trim()};});
+  CAT_SKILLS.push({id:slug(subject).slice(0,4)+"_"+level.toLowerCase()+"_"+slug(title).slice(0,40),subject,level,domain,title,cards,link:link||null});
+}
+const PRON=["je","tu","il / elle","nous","vous","ils / elles"];
+function conj(inf,tense,forms){ // forms: 6 formes complètes sans pronom
+  return forms.map((f,i)=>{
+    let p=PRON[i];
+    if(i===0 && /^[aeiouyhéè]/.test(f)) p="j'";
+    return `${inf} (${tense}) : ${p} …|${f}`;
+  });
+}
+function er(inf,tense){
+  const st=inf.slice(0,-2);
+  let f;
+  if(tense==="présent"){
+    f=["e","es","e","ons","ez","ent"].map(e=>st+e);
+    if(inf==="manger") f[3]="mangeons";
+    if(inf==="commencer") f[3]="commençons";
+  }else if(tense==="imparfait"){
+    f=["ais","ais","ait","ions","iez","aient"].map(e=>st+e);
+    if(inf==="manger") f=["mangeais","mangeais","mangeait","mangions","mangiez","mangeaient"];
+    if(inf==="commencer") f=["commençais","commençais","commençait","commencions","commenciez","commençaient"];
+  }else if(tense==="futur"){
+    f=["ai","as","a","ons","ez","ont"].map(e=>inf+e);
+  }
+  return conj(inf,tense,f);
+}
+function ers(list,tense){return list.flatMap(v=>er(v,tense));}
+function tbl(n){return Array.from({length:10},(_,j)=>`${n} × ${j+1}|${n*(j+1)}`);}
+function rng(a,b){return Array.from({length:b-a+1},(_,i)=>a+i);}
+
+// ───────── MATHÉMATIQUES ─────────
+S("Mathématiques","CP","Calcul mental","Doubles jusqu'à 10",rng(1,10).map(i=>`Double de ${i}|${2*i}`));
+S("Mathématiques","CP","Calcul mental","Moitiés des nombres pairs jusqu'à 20",rng(1,10).map(i=>`Moitié de ${2*i}|${i}`));
+S("Mathématiques","CP","Calcul mental","Compléments à 10",rng(1,9).map(i=>`${i} + … = 10|${10-i}`));
+S("Mathématiques","CP","Calcul mental","Additions jusqu'à 10 (sommes ≤ 10)",["2 + 3|5","4 + 2|6","5 + 3|8","6 + 3|9","7 + 2|9","4 + 4|8","5 + 4|9","6 + 4|10","3 + 5|8","7 + 3|10","1 + 8|9","2 + 7|9"]);
+S("Mathématiques","CP","Nombres","Nombre juste avant / juste après (jusqu'à 20)",["Le nombre qui vient juste après 9|10","Le nombre qui vient juste après 14|15","Le nombre qui vient juste avant 12|11","Le nombre qui vient juste avant 20|19","Le nombre qui vient juste après 19|20","Le nombre qui vient juste avant 16|15","Le nombre qui vient juste après 11|12","Le nombre qui vient juste avant 10|9"]);
+S("Mathématiques","CP","Nombres","Dizaines entières (10, 20, … 100)",["3 dizaines = …|30","5 dizaines = …|50","7 dizaines = …|70","10 dizaines = …|100","20 + 10|30","40 + 30|70","60 + 20|80","50 + 50|100","90 − 40|50","80 − 30|50"]);
+S("Mathématiques","CE1","Calcul mental","Compléments à 20",rng(1,19).map(i=>`${i} + … = 20|${20-i}`));
+S("Mathématiques","CE1","Calcul mental","Compléments à la dizaine supérieure",["7 + … = 10|3","13 + … = 20|7","18 + … = 20|2","24 + … = 30|6","35 + … = 40|5","47 + … = 50|3","52 + … = 60|8","66 + … = 70|4","79 + … = 80|1","83 + … = 90|7"]);
+S("Mathématiques","CE1","Calcul mental","Compléments à 100 (dizaines entières)",rng(1,9).map(i=>`${i*10} + … = 100|${100-i*10}`));
+S("Mathématiques","CE1","Calcul mental","Doubles jusqu'à 20 et doubles de dizaines",["Double de 11|22","Double de 12|24","Double de 15|30","Double de 20|40","Double de 25|50","Double de 30|60","Double de 40|80","Double de 50|100","Double de 35|70","Double de 13|26"]);
+S("Mathématiques","CE1","Calcul mental","Moitiés de nombres jusqu'à 100",["Moitié de 20|10","Moitié de 40|20","Moitié de 50|25","Moitié de 60|30","Moitié de 80|40","Moitié de 100|50","Moitié de 24|12","Moitié de 36|18","Moitié de 70|35","Moitié de 90|45"]);
+S("Mathématiques","CE1","Calcul mental","Ajouter ou retirer 10, 11, 9",["34 + 10|44","57 + 10|67","42 + 11|53","25 + 9|34","68 + 9|77","73 − 10|63","90 − 10|80","56 − 9|47","45 − 11|34","81 − 9|72"]);
+S("Mathématiques","CE1","Calcul mental","Multiplier par 2, par 5, par 10 (petits nombres)",["2 × 6|12","2 × 8|16","5 × 4|20","5 × 7|35","5 × 9|45","10 × 3|30","10 × 7|70","10 × 10|100","2 × 9|18","5 × 6|30"],LINK_MULT);
+S("Mathématiques","CE1","Mesures","Les mois et les jours",["Combien de jours dans une semaine ?|7","Combien de mois dans une année ?|12","Combien d'heures dans une journée ?|24","Combien de minutes dans une heure ?|60","Le jour après lundi|mardi","Le jour avant dimanche|samedi","Le mois après mars|avril","Le mois avant janvier|décembre","Quel mois vient après juin ?|juillet","Combien de jours dans une semaine de classe (lundi à vendredi) ?|5"]);
+S("Mathématiques","CE1","Géométrie","Les figures planes",["Figure à 3 côtés|triangle","Figure à 4 côtés égaux et 4 angles droits|carré","Figure à 4 côtés avec 4 angles droits (côtés inégaux)|rectangle","Figure sans côté, toute ronde|cercle","Figure à 5 côtés|pentagone","Figure à 6 côtés|hexagone"]);
+S("Mathématiques","CE1","Géométrie","Les solides",["Solide en forme de dé|cube","Solide en forme de boîte à chaussures|pavé droit","Solide en forme de ballon|sphère","Solide en forme de boîte de conserve|cylindre","Solide en forme de chapeau de clown|cône","Combien de faces a un cube ?|6"]);
+for(const n of [2,3,4,5,10]) S("Mathématiques","CE1","Tables de multiplication",`Table de ${n}`,tbl(n),LINK_MULT);
+for(const n of [6,7,8,9]) S("Mathématiques","CE2","Tables de multiplication",`Table de ${n}`,tbl(n),LINK_MULT);
+S("Mathématiques","CE2","Tables de multiplication","Tables de 2 à 5 : divisions",[...[2,3,4,5].flatMap(n=>[3,6,8,9].map(k=>`${n*k} ÷ ${n}|${k}`))],LINK_MULT);
+S("Mathématiques","CE2","Tables de multiplication","Tables de 6 à 9 : divisions",[...[6,7,8,9].flatMap(n=>[3,4,6,8].map(k=>`${n*k} ÷ ${n}|${k}`))],LINK_MULT);
+S("Mathématiques","CE2","Tables de multiplication","Les carrés (1 × 1 à 10 × 10)",rng(1,10).map(i=>`${i} × ${i}|${i*i}`),LINK_MULT);
+S("Mathématiques","CE2","Calcul mental","Compléments à 100",["35 + … = 100|65","42 + … = 100|58","68 + … = 100|32","71 + … = 100|29","86 + … = 100|14","19 + … = 100|81","54 + … = 100|46","27 + … = 100|73","93 + … = 100|7","48 + … = 100|52"]);
+S("Mathématiques","CE2","Calcul mental","Compléments à 1000 (centaines)",rng(1,9).map(i=>`${i*100} + … = 1 000|${1000-i*100}`));
+S("Mathématiques","CE2","Calcul mental","Multiplier par 10 et par 100",["34 × 10|340","7 × 100|700","56 × 10|560","12 × 100|1 200","80 × 10|800","25 × 100|2 500","9 × 10|90","100 × 100|10 000"]);
+S("Mathématiques","CE2","Calcul mental","Doubles et moitiés de grands nombres",["Double de 45|90","Double de 150|300","Double de 250|500","Double de 75|150","Moitié de 150|75","Moitié de 300|150","Moitié de 250|125","Moitié de 500|250","Moitié de 120|60","Moitié de 1 000|500"]);
+S("Mathématiques","CE2","Mesures","Conversions : longueurs",["1 m = … cm|100","1 km = … m|1 000","1 cm = … mm|10","1 m = … dm|10","2 m = … cm|200","3 km = … m|3 000","50 cm = … m|0,5 m","500 m = … km|0,5 km"]);
+S("Mathématiques","CE2","Mesures","Conversions : masses et capacités",["1 kg = … g|1 000","1 t = … kg|1 000","1 L = … mL|1 000","1 L = … cL|100","2 kg = … g|2 000","500 g = … kg|0,5 kg","1 L = … dL|10","3 L = … cL|300"]);
+S("Mathématiques","CM1","Calcul mental","Multiplier par 4, 5, 25 (astuces)",["× 4 = doubler deux fois : 4 × 15|60","× 5 = ×10 puis moitié : 5 × 24|120","× 25 : 25 × 4|100","25 × 8|200","25 × 12|300","5 × 18|90","4 × 35|140","4 × 25|100"]);
+S("Mathématiques","CM1","Fractions","Fractions simples : vocabulaire",["La moitié s'écrit en fraction|1/2","Le quart s'écrit en fraction|1/4","Le tiers s'écrit en fraction|1/3","Le dixième s'écrit en fraction|1/10","Un demi + un demi = …|1 entier","Quatre quarts = …|1 entier","Trois tiers = …|1 entier","Le quart de 20|5","Le tiers de 30|10","Le dixième de 50|5"]);
+S("Mathématiques","CM1","Calcul mental","Critères de divisibilité",["Un nombre est divisible par 2 s'il finit par …|0, 2, 4, 6 ou 8","Un nombre est divisible par 5 s'il finit par …|0 ou 5","Un nombre est divisible par 10 s'il finit par …|0","Un nombre est divisible par 3 si la somme de ses chiffres …|est dans la table de 3","Un nombre est divisible par 9 si la somme de ses chiffres …|est dans la table de 9","Un nombre est divisible par 4 si ses 2 derniers chiffres …|forment un nombre divisible par 4"]);
+S("Mathématiques","CM1","Géométrie","Périmètres et aires",["Périmètre d'un carré de côté 5 cm|20 cm","Périmètre d'un rectangle 6 cm × 4 cm|20 cm","Aire d'un carré de côté 5 cm|25 cm²","Aire d'un rectangle 6 cm × 4 cm|24 cm²","Formule du périmètre d'un carré|4 × côté","Formule de l'aire d'un rectangle|longueur × largeur"]);
+S("Mathématiques","CM2","Pourcentages","Pourcentages simples",["50 % de 80|40","25 % de 80|20","10 % de 80|8","100 % de 45|45","50 % de 120|60","25 % de 200|50","10 % de 350|35","75 % de 100|75","1 % de 100|1","20 % de 50|10"]);
+S("Mathématiques","CM2","Calcul mental","Multiplier et diviser par 0,1 / 10 / 100 / 1 000",["3,5 × 10|35","0,7 × 100|70","12 ÷ 10|1,2","45 ÷ 100|0,45","2,4 × 1 000|2 400","8 ÷ 1 000|0,008","0,5 × 10|5","250 ÷ 10|25"]);
+S("Mathématiques","CM2","Nombres","Multiples et diviseurs usuels",["Les 4 premiers multiples de 7|7, 14, 21, 28","Les diviseurs de 12|1, 2, 3, 4, 6, 12","Les diviseurs de 10|1, 2, 5, 10","Les diviseurs de 18|1, 2, 3, 6, 9, 18","Les nombres premiers inférieurs à 20|2, 3, 5, 7, 11, 13, 17, 19","Les diviseurs de 20|1, 2, 4, 5, 10, 20"]);
+
+// ───────── FRANÇAIS ─────────
+const V1A=["chanter","jouer","regarder","donner","manger"], V1B=["parler","aimer","danser","marcher","commencer"];
+S("Français","CE1","Conjugaison","Verbes du 1er groupe au présent (1)",ers(V1A,"présent"),LINK_GRAM);
+S("Français","CE1","Conjugaison","Verbes du 1er groupe au présent (2)",ers(V1B,"présent"),LINK_GRAM);
+S("Français","CE1","Conjugaison","Être et avoir au présent",[...conj("être","présent",["suis","es","est","sommes","êtes","sont"]),...conj("avoir","présent",["ai","as","a","avons","avez","ont"])],LINK_GRAM);
+S("Français","CE1","Conjugaison","Aller, faire, dire au présent",[...conj("aller","présent",["vais","vas","va","allons","allez","vont"]),...conj("faire","présent",["fais","fais","fait","faisons","faites","font"]),...conj("dire","présent",["dis","dis","dit","disons","dites","disent"])],LINK_GRAM);
+S("Français","CE1","Conjugaison","Infinitif des verbes (retrouver l'infinitif)",["« Il chante » : infinitif ?|chanter","« Nous jouons » : infinitif ?|jouer","« Ils mangent » : infinitif ?|manger","« Tu regardes » : infinitif ?|regarder","« Je suis » : infinitif ?|être","« Elle a » : infinitif ?|avoir","« Vous allez » : infinitif ?|aller","« Ils font » : infinitif ?|faire"],LINK_GRAM);
+S("Français","CE1","Orthographe","Homophones a / à",["Il … un chien. (a / à)|a","Je vais … l'école. (a / à)|à","Elle … mal à la tête. (a / à)|a","Nous allons … la plage. (a / à)|à","Il pense … ses vacances. (a / à)|à","Léa … gagné. (a / à)|a","Astuce : on peut remplacer « a » par …|avait"],LINK_GRAM);
+S("Français","CE1","Orthographe","Homophones et / est",["Le chat … noir. (et / est)|est","Paul … Marie jouent. (et / est)|et","Elle … grande. (et / est)|est","Il mange … il boit. (et / est)|et","Astuce : on peut remplacer « est » par …|était","Astuce : on peut remplacer « et » par …|et puis"],LINK_GRAM);
+S("Français","CE1","Orthographe","Homophones on / ont",["Ils … peur. (on / ont)|ont","… joue dehors. (On / Ont)|On","Les enfants … faim. (on / ont)|ont","… va au parc. (On / Ont)|On","Astuce : on peut remplacer « ont » par …|avaient","Astuce : on peut remplacer « on » par …|il"],LINK_GRAM);
+S("Français","CE1","Orthographe","Homophones son / sont",["Il prend … sac. (son / sont)|son","Ils … contents. (son / sont)|sont","Les chats … sur le lit. (son / sont)|sont","Elle range … cartable. (son / sont)|son","Astuce : on peut remplacer « sont » par …|étaient","Astuce : on peut remplacer « son » par …|mon"],LINK_GRAM);
+S("Français","CE1","Grammaire","Féminin des noms",["un roi → une …|reine","un chat → une …|chatte","un lion → une …|lionne","un coq → une …|poule","un garçon → une …|fille","un frère → une …|sœur","un homme → une …|femme","un oncle → une …|tante"],LINK_GRAM);
+S("Français","CE1","Grammaire","Pluriel des noms (cas particuliers)",["un cheval → des …|chevaux","un animal → des …|animaux","un journal → des …|journaux","un bateau → des …|bateaux","un gâteau → des …|gâteaux","un oiseau → des …|oiseaux","un jeu → des …|jeux","un feu → des …|feux"],LINK_GRAM);
+S("Français","CE1","Vocabulaire","Contraires",["Le contraire de grand|petit","Le contraire de haut|bas","Le contraire de chaud|froid","Le contraire de lent|rapide","Le contraire de gentil|méchant","Le contraire de joyeux|triste","Le contraire de ouvrir|fermer","Le contraire de monter|descendre","Le contraire de gagner|perdre","Le contraire de sec|mouillé"],LINK_GRAM);
+S("Français","CE1","Vocabulaire","Synonymes",["Un synonyme de « content »|heureux","Un synonyme de « maison »|habitation","Un synonyme de « enfant »|gamin","Un synonyme de « voiture »|automobile","Un synonyme de « parler »|dire","Un synonyme de « commencer »|débuter","Un synonyme de « peur »|crainte","Un synonyme de « beau »|joli"],LINK_GRAM);
+S("Français","CE2","Conjugaison","Verbes du 1er groupe à l'imparfait",ers(["chanter","jouer","manger","regarder","commencer"],"imparfait"),LINK_GRAM);
+S("Français","CE2","Conjugaison","Verbes du 1er groupe au futur",ers(["chanter","jouer","regarder","donner","parler"],"futur"),LINK_GRAM);
+S("Français","CE2","Conjugaison","Être et avoir : futur et imparfait",[...conj("être","futur",["serai","seras","sera","serons","serez","seront"]),...conj("avoir","futur",["aurai","auras","aura","aurons","aurez","auront"]),...conj("être","imparfait",["étais","étais","était","étions","étiez","étaient"]),...conj("avoir","imparfait",["avais","avais","avait","avions","aviez","avaient"])],LINK_GRAM);
+S("Français","CE2","Conjugaison","Verbes du 2e groupe au présent (finir, grandir…)",[...conj("finir","présent",["finis","finis","finit","finissons","finissez","finissent"]),...conj("grandir","présent",["grandis","grandis","grandit","grandissons","grandissez","grandissent"]),...conj("choisir","présent",["choisis","choisis","choisit","choisissons","choisissez","choisissent"])],LINK_GRAM);
+S("Français","CE2","Conjugaison","Venir, pouvoir, vouloir, prendre au présent",[...conj("venir","présent",["viens","viens","vient","venons","venez","viennent"]),...conj("pouvoir","présent",["peux","peux","peut","pouvons","pouvez","peuvent"]),...conj("vouloir","présent",["veux","veux","veut","voulons","voulez","veulent"]),...conj("prendre","présent",["prends","prends","prend","prenons","prenez","prennent"])],LINK_GRAM);
+S("Français","CE2","Conjugaison","Passé composé : participes passés",["Participe passé de chanter|chanté","Participe passé de finir|fini","Participe passé de prendre|pris","Participe passé de faire|fait","Participe passé de voir|vu","Participe passé de être|été","Participe passé de avoir|eu","Participe passé de venir|venu","Participe passé de dire|dit","Participe passé de mettre|mis"],LINK_GRAM);
+S("Français","CE2","Orthographe","Homophones ce / se, ces / ses",["… garçon est grand. (ce / se)|Ce","Il … lave les mains. (ce / se)|se","Elle range … livres. (ces / ses : les siens)|ses","Regarde … oiseaux là-bas. (ces / ses : ceux-là)|ces","Il … dépêche. (ce / se)|se","Léa a perdu … clés. (ces / ses : les siennes)|ses","Astuce : on remplace « ces » par …|ceux-ci / ceux-là"],LINK_GRAM);
+S("Français","CE2","Orthographe","Homophones la / l'a / là, ou / où, mes / mais",["Il … vu hier. (la / l'a / là)|l'a","Pose-le … ! (la / l'a / là)|là","… voiture est rouge. (La / L'a / Là)|La","… vas-tu ? (Ou / Où)|Où","Thé … café ? (ou / où)|ou","Je voulais venir, … j'étais malade. (mes / mais)|mais","Voici … livres. (mes / mais)|mes"],LINK_GRAM);
+S("Français","CE2","Orthographe","Infinitif en -er ou participe passé en -é",["Il va (manger / mangé).|manger","Elle a (chanter / chanté).|chanté","Nous aimons (jouer / joué).|jouer","Tu as (regarder / regardé).|regardé","Ils vont (parler / parlé).|parler","J'ai (donner / donné) mon livre.|donné","Astuce : pour choisir -er ou -é, on remplace par le verbe …|vendre (infinitif) ou vendu (participe)"],LINK_GRAM);
+S("Français","CE2","Grammaire","Nature des mots",["Dans « Le petit chat dort », « chat » est un …|nom","Dans « Le petit chat dort », « petit » est un …|adjectif","Dans « Le petit chat dort », « dort » est un …|verbe","Dans « Le petit chat dort », « Le » est un …|déterminant","Dans « Elle chante », « Elle » est un …|pronom","Dans « Il court vite », « vite » est un …|adverbe"],LINK_GRAM);
+S("Français","CE2","Grammaire","Trouver le sujet du verbe",["Dans « Le chat mange la souris. », le sujet est …|Le chat","Dans « Mes amis jouent au ballon. », le sujet est …|Mes amis","Dans « Demain, Léa part. », le sujet est …|Léa","Dans « Dans le jardin, les fleurs poussent. », le sujet est …|les fleurs","Comment trouver le sujet ?|Qui est-ce qui … ? / C'est … qui …","Dans « Nous lisons. », le sujet est …|Nous"],LINK_GRAM);
+S("Français","CE2","Grammaire","Les types de phrases",["« Il pleut. » est une phrase …|déclarative","« Quelle heure est-il ? » est une phrase …|interrogative","« Ferme la porte ! » est une phrase …|impérative","« Comme il est grand ! » est une phrase …|exclamative","Quel signe termine une phrase interrogative ?|?","Quelle forme de phrase commence par un verbe à l'impératif ?|la phrase impérative"],LINK_GRAM);
+S("Français","CE2","Vocabulaire","Préfixes et familles de mots",["Le contraire de « possible » avec un préfixe|impossible","Le contraire de « faire » avec un préfixe|défaire","Le contraire de « lisible »|illisible","Le contraire de « heureux »|malheureux","Le contraire de « patient »|impatient","Refaire signifie …|faire de nouveau","Un mot de la famille de « terre »|terrain / terrasse / enterrer","Un mot de la famille de « dent »|dentiste / dentier"],LINK_GRAM);
+S("Français","CM1","Conjugaison","Passé simple (3e personne)",["chanter (passé simple) : il …|chanta","chanter (passé simple) : ils …|chantèrent","finir (passé simple) : il …|finit","aller (passé simple) : elle …|alla","être (passé simple) : il …|fut","avoir (passé simple) : il …|eut","faire (passé simple) : ils …|firent","venir (passé simple) : il …|vint"],LINK_GRAM);
+S("Français","CM1","Conjugaison","Conditionnel présent (1er groupe, être, avoir)",[...conj("chanter","conditionnel",["chanterais","chanterais","chanterait","chanterions","chanteriez","chanteraient"]),...conj("être","conditionnel",["serais","serais","serait","serions","seriez","seraient"]),...conj("avoir","conditionnel",["aurais","aurais","aurait","aurions","auriez","auraient"])],LINK_GRAM);
+S("Français","CM1","Orthographe","Accord du participe passé avec être",["Elle est (parti / partie).|partie","Ils sont (arrivé / arrivés).|arrivés","Les filles sont (tombé / tombées).|tombées","Mon frère est (sorti / sortie).|sorti","Nous sommes (allé / allés) à la mer. (garçons)|allés","Elles sont (venu / venues).|venues"],LINK_GRAM);
+S("Français","CM1","Grammaire","Les fonctions dans la phrase",["Dans « Léa mange une pomme. », « une pomme » est …|COD (complément d'objet direct)","Dans « Il parle à son ami. », « à son ami » est …|COI (complément d'objet indirect)","Dans « Hier, il a plu. », « Hier » est …|complément circonstanciel de temps","Dans « Elle est contente. », « contente » est …|attribut du sujet","Comment trouver le COD ?|Verbe + quoi ? / qui ?","Dans « Le chien de Paul aboie. », « de Paul » est …|complément du nom"],LINK_GRAM);
+S("Français","CM2","Conjugaison","Subjonctif présent : être et avoir",[...conj("être","subjonctif","soit-sois-soit-soyons-soyez-soient".split("-")).map(x=>x.replace(") : ",") : que ").replace("que il","qu'il").replace("que ils","qu'ils")),...conj("avoir","subjonctif","aie-aies-ait-ayons-ayez-aient".split("-")).map(x=>x.replace(") : ",") : que ").replace("que il","qu'il").replace("que ils","qu'ils"))],LINK_GRAM);
+S("Français","CM2","Grammaire","Propositions et conjonctions",["Conjonction de coordination (mnémo)|mais, ou, et, donc, or, ni, car","Dans « Il pleut donc je reste. », « donc » est une …|conjonction de coordination","Dans « Je reste parce qu'il pleut. », « parce que » est une …|conjonction de subordination","Une phrase simple contient …|un seul verbe conjugué","Une phrase complexe contient …|plusieurs verbes conjugués"],LINK_GRAM);
+
+// ───────── ANGLAIS ─────────
+S("Anglais","CE1","Vocabulaire","Les couleurs",["rouge|red","bleu|blue","vert|green","jaune|yellow","noir|black","blanc|white","orange|orange","rose|pink","violet|purple","marron|brown"]);
+S("Anglais","CE1","Vocabulaire","Les nombres de 1 à 10",rng(1,10).map((n,i)=>`${n}|${["one","two","three","four","five","six","seven","eight","nine","ten"][i]}`));
+S("Anglais","CE1","Vocabulaire","Les jours de la semaine",["lundi|Monday","mardi|Tuesday","mercredi|Wednesday","jeudi|Thursday","vendredi|Friday","samedi|Saturday","dimanche|Sunday"]);
+S("Anglais","CE2","Vocabulaire","Les animaux",["chat|cat","chien|dog","cheval|horse","vache|cow","poisson|fish","oiseau|bird","souris|mouse","lapin|rabbit","cochon|pig","mouton|sheep"]);
+S("Anglais","CE2","Vocabulaire","La famille",["mère|mother","père|father","frère|brother","sœur|sister","grand-mère|grandmother","grand-père|grandfather","oncle|uncle","tante|aunt"]);
+S("Anglais","CM1","Vocabulaire","Les mois de l'année",["janvier|January","février|February","mars|March","avril|April","mai|May","juin|June","juillet|July","août|August","septembre|September","octobre|October","novembre|November","décembre|December"]);
+S("Anglais","CM2","Vocabulaire","Les nombres de 11 à 20 et dizaines",["11|eleven","12|twelve","13|thirteen","15|fifteen","18|eighteen","20|twenty","30|thirty","40|forty","50|fifty","100|one hundred"]);
+
+// ───────── GÉOGRAPHIE ─────────
+S("Géographie","CE2","Repères","Continents et océans",["Le continent où se trouve la France|l'Europe","Le plus grand océan|l'océan Pacifique","L'océan à l'ouest de l'Europe|l'océan Atlantique","L'océan au sud de l'Asie|l'océan Indien","Le continent le plus grand|l'Asie","Le continent le plus froid, tout au sud|l'Antarctique"]);
+S("Géographie","CE2","Repères","Départements et région (PACA)",["13|Bouches-du-Rhône (Marseille)","83|Var (Toulon)","84|Vaucluse (Avignon)","04|Alpes-de-Haute-Provence (Digne-les-Bains)","05|Hautes-Alpes (Gap)","06|Alpes-Maritimes (Nice)","La capitale de la région PACA|Marseille (préfecture)"]);
+S("Géographie","CM1","Repères","Capitales européennes",["France|Paris","Italie|Rome","Espagne|Madrid","Allemagne|Berlin","Portugal|Lisbonne","Royaume-Uni|Londres","Belgique|Bruxelles","Suisse|Berne","Grèce|Athènes","Pays-Bas|Amsterdam","Autriche|Vienne","Pologne|Varsovie"]);
+S("Géographie","CM1","Repères","Fleuves et montagnes de France",["Le plus long fleuve de France|la Loire","Fleuve qui traverse Paris|la Seine","Fleuve qui passe à Bordeaux|la Garonne","Fleuve qui passe à Lyon et se jette en Méditerranée|le Rhône","Plus haute montagne d'Europe occidentale|le mont Blanc","Chaîne de montagnes entre la France et l'Espagne|les Pyrénées","Chaîne de montagnes à l'est de la France|les Alpes"]);
+
+// ───────── HISTOIRE ─────────
+S("Histoire","CE2","Repères","Les grandes périodes",["La Préhistoire commence avec …|l'apparition des premiers humains","L'Antiquité commence avec …|l'invention de l'écriture","Le Moyen Âge commence en 476 avec …|la chute de l'Empire romain d'Occident","Les Temps modernes commencent en 1492 avec …|la découverte de l'Amérique","Les Temps modernes finissent en 1789 avec …|la Révolution française","L'époque contemporaine commence en …|1789"]);
+S("Histoire","CM1","Repères","Personnages et dates de l'histoire de France",["Date du baptême de Clovis|496","Couronnement de Charlemagne|800","Bataille de Marignan (François 1er)|1515","Le Roi-Soleil|Louis XIV","Prise de la Bastille|14 juillet 1789","Napoléon Bonaparte devient empereur|1804","Fin de la Première Guerre mondiale|1918","Fin de la Seconde Guerre mondiale|1945"]);
+
+// ───────── SCIENCES ─────────
+S("Sciences","CE1","Matière","Les états de l'eau",["L'eau solide s'appelle …|la glace","L'eau gazeuse s'appelle …|la vapeur d'eau","Passage de l'état liquide à solide|la solidification (congélation)","Passage de l'état liquide à gazeux|l'évaporation (ébullition)","Passage de l'état solide à liquide|la fusion","À quelle température l'eau gèle-t-elle ?|0 °C","À quelle température l'eau bout-elle ?|100 °C"]);
+S("Sciences","CE2","Vivant","Le corps humain",["Organe qui pompe le sang|le cœur","Organes qui servent à respirer|les poumons","Os qui protège le cerveau|le crâne","Combien de sens avons-nous ?|5","Organe du goût|la langue","Organe qui digère les aliments (poche)|l'estomac"]);
+S("Sciences","CM1","Terre et espace","Le système solaire",["La planète la plus proche du Soleil|Mercure","La planète que nous habitons|la Terre","La planète rouge|Mars","La plus grande planète|Jupiter","La planète aux anneaux|Saturne","Étoile au centre du système solaire|le Soleil","Satellite naturel de la Terre|la Lune","Durée d'une rotation de la Terre sur elle-même|24 heures (un jour)"]);
+
+// ═══════════════════════════════════════════════════════════
+// MES BOÎTES DE LEITNER NUMÉRIQUES (module élève, cartes perso + compétences)
+// ═══════════════════════════════════════════════════════════
+let pst=null, persoClass=null;
+const pcFilter={subject:'Tous',level:'Tous'};
+let peStage=null; // brouillon d'édition {setId|null, title, cards:[{id,q,a}]}
+
+async function pLoad(name,classId){
+  let v=null;
+  try{
+    if(useFirebase){const snap=await db.ref(`leitner/perso/${classId}/${encName(name)}`).once('value');v=snap.val();}
+    else{const raw=localStorage.getItem(`leitner_perso_${classId}_${encName(name)}`);if(raw)v=JSON.parse(raw);}
+  }catch(e){console.error(e);}
+  if(!v)v={name,classId,sets:{}};
+  v.name=name;v.classId=classId;v.sets=v.sets||{};
+  Object.values(v.sets).forEach(s=>{
+    s.boxes=s.boxes||{};s.sessions=s.sessions||0;s.last=s.last||null;
+    s.cards=Array.isArray(s.cards)?s.cards:(s.cards?Object.values(s.cards):[]);
+  });
+  return v;
+}
+async function pSave(){
+  setSyncBadge('saving');
+  try{ if(useFirebase){await db.ref(`leitner/perso/${pst.classId}/${encName(pst.name)}`).set(pst);setSyncBadge('ok');} }
+  catch(e){console.error(e);setSyncBadge('off');}
+  localStorage.setItem(`leitner_perso_${pst.classId}_${encName(pst.name)}`,JSON.stringify(pst));
+  if(!useFirebase)setSyncBadge('cfg');
+}
+async function pNames(classId){
+  const set=new Set(await fbGetStudentsInClass(classId));
+  if(useFirebase){
+    try{const snap=await db.ref(`leitner/perso/${classId}`).once('value');const v=snap.val();if(v)Object.values(v).forEach(s=>s&&s.name&&set.add(s.name));}catch(e){}
+  }
+  const prefix=`leitner_perso_${classId}_`;
+  for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith(prefix)){try{set.add(JSON.parse(localStorage.getItem(k)).name);}catch{}}}
+  return [...set].sort();
+}
+
+// ── Choix de l'élève ──
+async function persoOpen(){
+  pst=null;persoClass=null;
+  document.getElementById('perso-step1').style.display='block';
+  document.getElementById('perso-step2').style.display='none';
+  showScreen('perso');
+  const wrap=document.getElementById('perso-classes');
+  wrap.innerHTML='<div class="class-loading"><div class="spinner"></div></div>';
+  if(!classesCache.length){try{classesCache=await fbGetClasses();}catch(e){}}
+  wrap.innerHTML='';
+  if(!classesCache.length){wrap.innerHTML='<span class="chip-empty">Crée d\'abord une classe sur l\'accueil.</span>';return;}
+  classesCache.forEach(c=>{
+    const b=document.createElement('button');b.className='chip';b.textContent=`${c.name}${c.school?' · '+c.school:''}`;b.style.fontSize='20px';
+    b.onclick=()=>persoPickClass(c);wrap.appendChild(b);
+  });
+}
+async function persoPickClass(c){
+  persoClass=c;
+  document.getElementById('perso-step1').style.display='none';
+  document.getElementById('perso-step2').style.display='flex';
+  document.getElementById('perso-csh-school').textContent=c.school||'—';
+  document.getElementById('perso-csh-name').textContent=c.name;
+  document.getElementById('perso-prenom').value='';
+  const wrap=document.getElementById('perso-chips');
+  wrap.innerHTML='<div class="class-loading"><div class="spinner"></div></div>';
+  const names=await pNames(c.id);
+  wrap.innerHTML='';
+  if(!names.length){wrap.innerHTML='<span class="chip-empty">Aucun élève — écris ton prénom ci-dessous</span>';return;}
+  names.forEach(n=>{const b=document.createElement('button');b.className='chip';b.textContent=n;b.onclick=()=>{document.getElementById('perso-prenom').value=n;persoLogin();};wrap.appendChild(b);});
+}
+function persoBackClass(){persoOpen();}
+async function persoLogin(){
+  const inp=document.getElementById('perso-prenom'),raw=inp.value.trim();
+  if(!raw){inp.style.borderColor='#E53935';inp.focus();setTimeout(()=>inp.style.borderColor='',1600);return;}
+  const name=raw.charAt(0).toUpperCase()+raw.slice(1);
+  pst=await pLoad(name,persoClass.id);
+  await pSave();
+  persoHome();
+}
+
+// ── Utilitaires de boîtes ──
+function skillOf(s){return CAT_SKILLS.find(k=>k.id===s.id);}
+function pSetCards(s){
+  if(s.kind==='cat'){const k=skillOf(s);return k?k.cards.map((c,i)=>({id:String(i),q:c.q,a:c.a})):[];}
+  return s.cards||[];
+}
+function pSetInfo(s){
+  if(s.kind==='cat'){const k=skillOf(s);const sub=k?SUBJECTS[k.subject]:null;return{emoji:sub?sub.emoji:'📦',color:sub?sub.color:'#7E57C2',sub:k?`${k.subject} · ${k.level} · ${k.domain}`:'',link:k?k.link:null};}
+  return{emoji:'✏️',color:'#FF7043',sub:'Mes fiches',link:null};
+}
+function pCardsFor(s,count){
+  const out=[];
+  pSetCards(s).forEach(c=>{const b=s.boxes[c.id]||1;if(b===5)return;if(count%BOX_FREQ[b-1]===0)out.push({...c,box:b});});
+  return out.sort((a,b)=>a.box!==b.box?a.box-b.box:Math.random()-.5);
+}
+function pAvail(s){
+  const cards=pSetCards(s);
+  if(!cards.length)return -2;
+  if(cards.every(c=>(s.boxes[c.id]||1)===5))return -1;
+  if(s.last===todayStr())return 'today';
+  const next=(s.sessions||0)+1;
+  for(let d=0;d<=16;d++)if(pCardsFor(s,next+d).length)return d;
+  return 16;
+}
+
+// ── Tableau "Mes boîtes" ──
+function persoHome(){
+  document.getElementById('ph-title').textContent=`📦 Les boîtes de ${pst.name}`;
+  const list=document.getElementById('ph-list');list.innerHTML='';
+  const sets=Object.values(pst.sets);
+  if(!sets.length){list.innerHTML='<p class="p-hint" style="text-align:center;font-size:17px;">Tu n\'as pas encore de boîte.<br>Choisis des compétences ou crée tes propres fiches ! 👆</p>';showScreen('persohome');return;}
+  sets.forEach(s=>{
+    const info=pSetInfo(s),cards=pSetCards(s),n=cards.length||1;
+    const dist=[0,0,0,0,0];cards.forEach(c=>dist[(s.boxes[c.id]||1)-1]++);
+    const av=pAvail(s);
+    let label='▶ Jouer',dis=false,note='';
+    if(av===-2){label='Aucune fiche';dis=true;}
+    else if(av===-1){label='⭐ Tout maîtrisé';dis=true;}
+    else if(av==='today'){label='✅ Fait aujourd\'hui';dis=true;note='À demain !';}
+    else if(av>0){label=`Dans ${av} séance${av>1?'s':''}`;dis=true;}
+    const div=document.createElement('div');div.className='p-set';div.style.setProperty('--c',info.color);
+    div.innerHTML=`<div class="p-set-head"><div><div class="p-set-sub">${info.emoji} ${info.sub}</div><div class="p-set-title">${esc(s.title)}</div></div><div class="p-set-sub">Séance ${s.sessions||0}</div></div>
+      <div class="p-bars">${dist.map((v,i)=>`<div style="width:${v/n*100}%;background:${BOX_COLORS[i]}"></div>`).join('')}</div>
+      <div class="p-boxes">${dist.map((v,i)=>`<span style="background:${BOX_COLORS[i]}">${i===4?'⭐':'📦'+(i+1)} : ${v}</span>`).join('')}</div>
+      <div class="p-row"></div>`;
+    const row=div.querySelector('.p-row');
+    const play=document.createElement('button');play.className='p-play';play.textContent=label;play.disabled=dis;
+    play.onclick=()=>persoPlay(s.id);row.appendChild(play);
+    if(note){const sp=document.createElement('span');sp.className='p-set-sub';sp.textContent=note;row.appendChild(sp);}
+    if(info.link){const a=document.createElement('a');a.className='p-link';a.href=info.link.url;a.target='_blank';a.rel='noopener';a.textContent=info.link.label;row.appendChild(a);}
+    if(s.kind==='custom'){const e=document.createElement('button');e.className='p-mini';e.textContent='✏️ Modifier';e.onclick=()=>persoEditSet(s.id);row.appendChild(e);}
+    const d=document.createElement('button');d.className='p-mini';d.textContent='🗑️';d.onclick=()=>persoDeleteSet(s.id);row.appendChild(d);
+    list.appendChild(div);
+  });
+  showScreen('persohome');
+}
+function esc(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+async function persoDeleteSet(id){
+  if(!confirm('Supprimer cette boîte et sa progression ?'))return;
+  delete pst.sets[id];await pSave();persoHome();
+}
+
+// ── Catalogue ──
+function persoOpenCatalogue(){pcFilter.subject='Tous';pcFilter.level='Tous';document.getElementById('pc-search').value='';renderCatalogue();showScreen('percat');}
+function renderCatalogue(){
+  const mk=(id,vals,key)=>{const w=document.getElementById(id);w.innerHTML='';['Tous',...vals].forEach(v=>{const b=document.createElement('button');b.className='p-fchip'+(pcFilter[key]===v?' on':'');b.textContent=key==='subject'&&SUBJECTS[v]?`${SUBJECTS[v].emoji} ${v}`:v;b.onclick=()=>{pcFilter[key]=v;renderCatalogue();};w.appendChild(b);});};
+  mk('pc-subjects',Object.keys(SUBJECTS),'subject');mk('pc-levels',LEVELS,'level');
+  const q=document.getElementById('pc-search').value.trim().toLowerCase();
+  const list=document.getElementById('pc-list');list.innerHTML='';
+  const items=CAT_SKILLS.filter(k=>(pcFilter.subject==='Tous'||k.subject===pcFilter.subject)&&(pcFilter.level==='Tous'||k.level===pcFilter.level)&&(!q||(k.title+' '+k.domain+' '+k.subject).toLowerCase().includes(q)));
+  if(!items.length){list.innerHTML='<p class="p-hint" style="text-align:center">Aucune compétence trouvée.</p>';return;}
+  let lastG='',lastD='';
+  items.forEach(k=>{
+    const g=`${k.subject} — ${k.level}`;
+    if(g!==lastG){const h=document.createElement('div');h.className='p-group';h.style.color=SUBJECTS[k.subject].color;h.textContent=`${SUBJECTS[k.subject].emoji} ${g}`;list.appendChild(h);lastG=g;lastD='';}
+    if(k.domain!==lastD){const d=document.createElement('div');d.className='p-domain';d.textContent=k.domain;list.appendChild(d);lastD=k.domain;}
+    const has=!!pst.sets[k.id];
+    const row=document.createElement('div');row.className='p-skill';
+    row.innerHTML=`<div><b>${esc(k.title)}</b><small>${k.cards.length} fiches${k.link?' · 🔗 entraînement disponible':''}</small></div>`;
+    const b=document.createElement('button');b.className='p-add'+(has?' done':'');b.textContent=has?'✓ Ajoutée':'＋ Ajouter';
+    b.onclick=async()=>{if(pst.sets[k.id]){snack('Déjà dans tes boîtes ✓');return;}
+      pst.sets[k.id]={id:k.id,kind:'cat',title:k.title,boxes:{},sessions:0,last:null};await pSave();snack('📦 Ajoutée à tes boîtes !');renderCatalogue();};
+    row.appendChild(b);list.appendChild(row);
+  });
+}
+
+// ── Créer / modifier ses fiches ──
+function persoEditSet(id){
+  const s=id?pst.sets[id]:null;
+  peStage={setId:id,cards:s?s.cards.map(c=>({...c})):[]};
+  document.getElementById('pe-title').value=s?s.title:'';
+  if(!peStage.cards.length){peStage.cards.push(peNewCard());peStage.cards.push(peNewCard());}
+  peRender();showScreen('percustom');
+}
+function peNewCard(){return{id:'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),q:'',a:''};}
+function peRender(){
+  const w=document.getElementById('pe-cards');w.innerHTML='';
+  peStage.cards.forEach((c,i)=>{
+    const d=document.createElement('div');d.className='p-card-edit';
+    d.innerHTML=`<input type="text" placeholder="Question (recto)" value="${esc(c.q)}" oninput="peStage.cards[${i}].q=this.value"><input type="text" placeholder="Réponse (verso)" value="${esc(c.a)}" oninput="peStage.cards[${i}].a=this.value"><button onclick="peDel(${i})" aria-label="Supprimer">🗑️</button>`;
+    w.appendChild(d);
+  });
+}
+function peAddCard(){peStage.cards.push(peNewCard());peRender();const ins=document.querySelectorAll('#pe-cards .p-card-edit input');if(ins.length>=2)ins[ins.length-2].focus();}
+function peDel(i){peStage.cards.splice(i,1);peRender();}
+async function peSave(){
+  const title=document.getElementById('pe-title').value.trim();
+  if(!title){snack('Donne un nom à ta boîte !');document.getElementById('pe-title').focus();return;}
+  const cards=peStage.cards.map(c=>({id:c.id,q:c.q.trim(),a:c.a.trim()})).filter(c=>c.q&&c.a);
+  if(!cards.length){snack('Écris au moins une fiche (question + réponse) !');return;}
+  let s=peStage.setId?pst.sets[peStage.setId]:null;
+  if(!s){const id='perso_'+Date.now().toString(36);s=pst.sets[id]={id,kind:'custom',title,cards,boxes:{},sessions:0,last:null};}
+  else{s.title=title;s.cards=cards;Object.keys(s.boxes).forEach(k=>{if(!cards.some(c=>c.id===k))delete s.boxes[k];});}
+  await pSave();snack('✅ Boîte enregistrée !');persoHome();
+}
+
+// ── Jeu ──
+async function persoPlay(id){
+  const s=pst.sets[id];if(!s||pAvail(s)!==0)return;
+  const today=todayStr();
+  s.sessions=(s.sessions||0)+1;s.last=today;
+  const cards=pCardsFor(s,s.sessions).slice(0,MAX_SESSION);
+  session={perso:true,setId:id,catId:'perso',cards,index:0,correct:0,wrong:0,moves:[]};
+  await pSave();
+  renderCard();showScreen('game');
+}
+function persoCatInfo(){const s=pst.sets[session.setId],i=pSetInfo(s);return{name:s.title,emoji:i.emoji,color:i.color};}
+function exitGame(){
+  if(session&&session.perso){persoHome();}
+  else{showScreen('dashboard');renderDashboard();}
+}
+
 init();
 </script>
 </body>
